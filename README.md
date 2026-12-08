@@ -48,7 +48,7 @@ Easily accessible via **Site Administration > Appearance > Themes > Liquid (cog 
 
 ## Compatibility
 
-Liquid 1.2.0 supports Moodle 5.0.x, 5.1.x and 5.2.x.
+Liquid 1.2.1 supports Moodle 5.0.x, 5.1.x and 5.2.x.
 
 ## Installation
 

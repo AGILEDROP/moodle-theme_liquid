@@ -26,8 +26,8 @@ defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'theme_liquid';
 // Keep the 1.x version number lower than the 2.0 version number.
-$plugin->version = 2026101200;
-$plugin->release = '1.2.0';
+$plugin->version = 2026101201;
+$plugin->release = '1.2.1';
 $plugin->maturity = MATURITY_STABLE;
 $plugin->requires = 2025041400;
 $plugin->supported = [500, 502];

@@ -2,6 +2,15 @@
 
 All notable changes to the Liquid theme are documented in this file.
 
+## 1.2.1
+
+Compatible with Moodle 5.0, 5.1 and 5.2. Moodle 5.3 is supported by Liquid 2.0.
+
+### Fixed
+
+- Front page slider: HTML tags, quotes and entities in slide text no longer break image alt attributes.
+- Added a missing alt attribute to uploaded slider images without a link.
+
 ## 1.2.0
 
 Compatible with Moodle 5.0, 5.1 and 5.2. Moodle 5.3 is supported by Liquid 2.0.
