@@ -8,7 +8,7 @@ flexible navigation and a configurable front page.
 | Liquid version | Moodle versions |
 | --- | --- |
 | 2.0.0 | 5.3 |
-| 1.1.1 | 5.0, 5.1, 5.2 |
+| 1.2.x | 5.0, 5.1, 5.2 |
 | 1.0.4 | 4.3, 4.4, 4.5 |
 
 Choose the package for your Moodle version from
@@ -50,7 +50,7 @@ Extract the plugin or check out the matching release from the [GitHub repository
 
 ### Complete the installation
 
-After installing the files with Composer, manually or with Git, open **Site administration → Notifications**. Alternatively, run the following command from the Moodle project root:
+After installing the files with Composer, manually or with Git, open **Site administration → Notifications**. Alternatively, run the following command from Moodle's web root (`public/` if your installation uses it):
 
 ```bash
 php admin/cli/upgrade.php
@@ -67,7 +67,7 @@ typography, borders, the slider, FAQ, navigation, social links and custom SCSS.
 
 - Back up your site and test the upgrade on a staging copy first.
 - Upgrade Moodle to 5.3 and deploy Liquid 2.0.0 as part of the same maintenance
-  window. Use Liquid 1.1.x for Moodle 5.0–5.2.
+  window. Use Liquid 1.2.x for Moodle 5.0–5.2.
 - Replace the old theme directory with the new package, complete Notifications
   and purge caches. Keep the existing database and Moodle data directory.
 - Review your theme settings, uploaded images, custom SCSS and navigation.
