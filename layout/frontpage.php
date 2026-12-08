@@ -88,6 +88,7 @@ for ($i = 1; $i <= $slider['numberslides']; $i++) {
 
     $slide['slideimage'] = trim($PAGE->theme->setting_file_url($prefix . 'image', $prefix . 'image') ?: '');
     $slide['slidetext'] = theme_liquid_setting($prefix . 'text', 'format_html');
+    $slide['slidealt'] = theme_liquid_slide_alt_text($slide['slidetext']);
     $slide['slidelink'] = trim(theme_liquid_setting($prefix . 'link') ?: '');
     $slide['slidetextcolor'] = trim(theme_liquid_setting($prefix . 'textcolor') ?: '');
     $textsize = theme_liquid_setting($prefix . 'textsize');

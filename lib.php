@@ -204,6 +204,24 @@ function theme_liquid_setting($setting, $format = true) {
 }
 
 /**
+ * Convert formatted slide text, which may contain HTML, to plain text for an image alt attribute.
+ *
+ * @param string|false $slidetext Formatted slide text, or false when the setting is empty.
+ * @return string
+ */
+function theme_liquid_slide_alt_text($slidetext): string {
+    if (empty($slidetext)) {
+        return '';
+    }
+
+    // Keep words from adjacent block elements apart once the tags are stripped.
+    $text = preg_replace('~<(br|/(p|div|h[1-6]|li))\b[^>]*>~i', '$0 ', $slidetext);
+    $text = html_entity_decode(strip_tags($text), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+
+    return trim(preg_replace('/\s+/u', ' ', $text));
+}
+
+/**
  * Serve files form theme settings.
  *
  * @param stdClass $course
